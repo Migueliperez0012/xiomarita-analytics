@@ -1,0 +1,31 @@
+{
+  "name": "xiomarita-analytics-pro",
+  "private": true,
+  "version": "2.2.0",
+  "type": "module",
+  "description": "Sistema comercial Xiomarita con reportes auditados, respaldos SQLite automáticos y restauración segura",
+  "scripts": {
+    "dev": "concurrently -k \"node server.js\" \"vite --host 127.0.0.1\"",
+    "build": "vite build",
+    "start": "cross-env NODE_ENV=production node server.js",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "echarts": "^6.1.0",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.1.0",
+    "jspdf": "^4.2.1",
+    "sql.js": "^1.13.0",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz",
+    "xlsx-js-style": "^1.2.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "cross-env": "^7.0.3",
+    "vite": "^6.3.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

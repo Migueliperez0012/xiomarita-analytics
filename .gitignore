@@ -1,0 +1,17 @@
+# Dependencias y builds
+node_modules/
+dist/
+
+# Datos del negocio y secretos (NUNCA subir)
+data/
+*.sqlite
+*.sqlite-*
+.session-secret
+.env
+
+# Pruebas locales, respaldos y archivos temporales
+prueba_*/
+*.bak
+auditoria.txt
+*.log
+.DS_Store
